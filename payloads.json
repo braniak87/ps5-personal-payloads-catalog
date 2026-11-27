@@ -10,12 +10,28 @@
       "url": "https://github.com/atreus04-GG/ps5tailscale/releases/download/v1.0.3-beta/ps5tailscale-v1.0.3.elf"
     },
     {
-      "id": "felipemelchior-driftcheck5",
-      "name": "driftcheck5",
-      "description": "Controller tester for jailbroken PS5",
-      "filename": "DriftCheck.elf",
-      "version": "01.000.000",
-      "url": "https://github.com/felipemelchior/driftcheck5/releases/download/01.000.000/DriftCheck.elf"
+      "id": "igorwojda-ps5-disk-space-analyzer",
+      "name": "ps5-disk-space-analyzer",
+      "description": "Disk Space Analyzer for PS5",
+      "filename": "disk-space-analyzer-v1.0.0-beta6.elf",
+      "version": "1.0.0-beta6",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.0-beta6/disk-space-analyzer-v1.0.0-beta6.elf"
+    },
+    {
+      "id": "j7mbo-nasbridge-ps5",
+      "name": "nasbridge-ps5",
+      "description": "A native PS5 homebrew app to browse and install games from your NAS.",
+      "filename": "NASBridge-0.7.0.elf",
+      "version": "0.7.0",
+      "url": "https://github.com/J7mbo/nasbridge-ps5/releases/download/v0.7.0/NASBridge-0.7.0.elf"
+    },
+    {
+      "id": "jpemendonca-omnipad-ce",
+      "name": "OmniPad-CE",
+      "description": "Use third-party controllers on a jailbroken PS5 (FW 7.00–13.60): USB, 2.4 GHz dongles and Bluetooth via a USB adapter, as DualSense players 2–4. Community continuation of OmniPad.",
+      "filename": "OmniPad-CE.elf",
+      "version": "1.7.1",
+      "url": "https://github.com/jpemendonca/OmniPad-CE/releases/download/v1.7.1/OmniPad-CE.elf"
     },
     {
       "id": "notmaj0r-prosperomgr",
@@ -26,44 +42,12 @@
       "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf"
     },
     {
-      "id": "porhe911-app-title",
-      "name": "App-Title",
-      "description": "Standalone PS5 ELF payload for game and application title IDs, configurable placement and colours, and a Media settings shortcut.",
-      "filename": "App_Title_v0.2.17.elf",
-      "version": "0.2.17",
-      "url": "https://github.com/porhe911/App-Title/releases/download/v0.2.17/App_Title_v0.2.17.elf"
-    },
-    {
-      "id": "rfarkv-ps5-dualsense-deadzone",
-      "name": "ps5-dualsense-deadzone",
-      "description": "Fork of Iziman127/ps5-dualsense-deadzone. DualSense stick deadzone filter for jailbroken PS5, adding anti-deadzone, per-game presets, on-screen notifications and a home-screen icon.",
-      "filename": "ps5-dualsense-deadzone.elf",
-      "version": "0.2",
-      "url": "https://github.com/rfarkv/ps5-dualsense-deadzone/releases/download/v0.2/ps5-dualsense-deadzone.elf"
-    },
-    {
-      "id": "stonedmodder-prospero-menu",
-      "name": "Prospero-Menu",
-      "description": "Community expandable overlay system for homebrewed PS5",
-      "filename": "ProsperoMenu.elf",
-      "version": "1.1.0",
-      "url": "https://github.com/StonedModder/Prospero-Menu/releases/download/v1.1.0/ProsperoMenu.elf"
-    },
-    {
-      "id": "tsuramatsu1-apr-emu-updater",
-      "name": "apr-emu-updater",
-      "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
-      "filename": "apr_emu_updater_v2.0.6.elf",
-      "version": "2.0.6",
-      "url": "https://github.com/tsuramatsu1/apr-emu-updater/releases/download/v2.0.6/apr_emu_updater_v2.0.6.elf"
-    },
-    {
-      "id": "x1nons-prefbar",
-      "name": "PrefBar",
-      "description": "Standalone PS5 Performance Overlay",
-      "filename": "Prefbar_V0.3.1.elf",
-      "version": "0.3.1",
-      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf"
+      "id": "seregonwar-zftpd",
+      "name": "zftpd",
+      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
+      "filename": "zftpd-ps4-v1.7.1.bin",
+      "version": "1.7.1",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps4-v1.7.1.bin"
     }
   ]
 }
