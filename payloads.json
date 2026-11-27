@@ -40,14 +40,6 @@
       "filename": "ProsperoMgr.elf",
       "version": "1.2.1",
       "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf"
-    },
-    {
-      "id": "seregonwar-zftpd",
-      "name": "zftpd",
-      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "filename": "zftpd-ps4-v1.7.1.bin",
-      "version": "1.7.1",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps4-v1.7.1.bin"
     }
   ]
 }
