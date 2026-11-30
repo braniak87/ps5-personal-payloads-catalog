@@ -10,6 +10,14 @@
       "url": "https://github.com/atreus04-GG/ps5tailscale/releases/download/v1.0.3-beta/ps5tailscale-v1.0.3.elf"
     },
     {
+      "id": "echostretch-kstuff-ng",
+      "name": "kstuff-ng",
+      "description": "",
+      "filename": "kstuff.elf",
+      "version": "1.00",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf"
+    },
+    {
       "id": "igorwojda-ps5-disk-space-analyzer",
       "name": "ps5-disk-space-analyzer",
       "description": "Disk Space Analyzer for PS5",
