@@ -47,6 +47,15 @@
       "released": "2026-11-29T22:16:23Z"
     },
     {
+      "id": "mushidani-xmb5",
+      "name": "XMB5",
+      "description": "A native recreation of the PlayStation 3 XMB experience on jailbroken PlayStation 5 consoles, featuring classic animations, wave backgrounds and customizable categories.",
+      "filename": "XMB5.elf",
+      "version": "1.0-beta",
+      "url": "https://github.com/mushidani/XMB5/releases/download/v1.0-beta/XMB5.elf",
+      "released": "2026-11-26T03:48:23Z"
+    },
+    {
       "id": "notmaj0r-prosperomgr",
       "name": "ProsperoMgr",
       "description": "All-In-One manager for your PS5!",
