@@ -15,18 +15,18 @@
       "name": "kstuff-ng",
       "description": "",
       "filename": "kstuff.elf",
-      "version": "1.02",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
-      "released": "2026-12-02T00:31:12Z"
+      "version": "1.03",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
+      "released": "2026-12-03T18:05:38Z"
     },
     {
       "id": "igorwojda-ps5-disk-space-analyzer",
       "name": "ps5-disk-space-analyzer",
       "description": "Disk Space Analyzer for PS5",
-      "filename": "disk-space-analyzer-v1.5.0.elf",
-      "version": "1.5.0",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.5.0/disk-space-analyzer-v1.5.0.elf",
-      "released": "2026-12-02T00:20:40Z"
+      "filename": "disk-space-analyzer-v1.6.1.elf",
+      "version": "1.6.1",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.1/disk-space-analyzer-v1.6.1.elf",
+      "released": "2026-12-03T08:36:49Z"
     },
     {
       "id": "j7mbo-nasbridge-ps5",
