@@ -8,7 +8,11 @@
       "filename": "ps5tailscale-v1.0.3.elf",
       "version": "1.0.3-beta",
       "url": "https://github.com/atreus04-GG/ps5tailscale/releases/download/v1.0.3-beta/ps5tailscale-v1.0.3.elf",
-      "released": "2026-10-08T01:26:07Z"
+      "author": "atreus04-GG",
+      "source": "https://github.com/atreus04-GG/ps5tailscale",
+      "last_update": "2026-10-08",
+      "checksum": "ecfbb8fb8bdc0047f196753e3562d249087f8fcdeaa283a778c56ef75ca3a956",
+      "details_url": "https://raw.githubusercontent.com/atreus04-GG/ps5tailscale/main/README.md"
     },
     {
       "id": "echostretch-kstuff-ng",
@@ -17,16 +21,23 @@
       "filename": "kstuff.elf",
       "version": "1.03",
       "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
-      "released": "2026-12-03T18:05:38Z"
+      "author": "EchoStretch",
+      "source": "https://github.com/EchoStretch/kstuff-ng",
+      "last_update": "2026-12-03",
+      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701"
     },
     {
       "id": "igorwojda-ps5-disk-space-analyzer",
       "name": "ps5-disk-space-analyzer",
       "description": "Disk Space Analyzer for PS5",
-      "filename": "disk-space-analyzer-v1.6.1.elf",
-      "version": "1.6.1",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.1/disk-space-analyzer-v1.6.1.elf",
-      "released": "2026-12-03T08:36:49Z"
+      "filename": "disk-space-analyzer-v1.6.2.elf",
+      "version": "1.6.2",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.2/disk-space-analyzer-v1.6.2.elf",
+      "author": "igorwojda",
+      "source": "https://github.com/igorwojda/ps5-disk-space-analyzer",
+      "last_update": "2026-12-04",
+      "checksum": "06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc",
+      "details_url": "https://raw.githubusercontent.com/igorwojda/ps5-disk-space-analyzer/main/README.md"
     },
     {
       "id": "j7mbo-nasbridge-ps5",
@@ -35,7 +46,11 @@
       "filename": "NASBridge-0.7.0.elf",
       "version": "0.7.0",
       "url": "https://github.com/J7mbo/nasbridge-ps5/releases/download/v0.7.0/NASBridge-0.7.0.elf",
-      "released": "2026-11-26T11:21:49Z"
+      "author": "J7mbo",
+      "source": "https://github.com/J7mbo/nasbridge-ps5",
+      "last_update": "2026-11-26",
+      "checksum": "6737ae3cbb0507ca3c45d6cdeb26c428a931ad9a7c0b7cfc6e08aa295b2dc74c",
+      "details_url": "https://raw.githubusercontent.com/J7mbo/nasbridge-ps5/main/README.md"
     },
     {
       "id": "jpemendonca-omnipad-ce",
@@ -44,7 +59,11 @@
       "filename": "OmniPad-CE.elf",
       "version": "1.7.2",
       "url": "https://github.com/jpemendonca/OmniPad-CE/releases/download/v1.7.2/OmniPad-CE.elf",
-      "released": "2026-11-29T22:16:23Z"
+      "author": "jpemendonca",
+      "source": "https://github.com/jpemendonca/OmniPad-CE",
+      "last_update": "2026-11-29",
+      "checksum": "27e272bd42844652a2ded2e3252422a2e802c98313509805da41e6929dd90fc2",
+      "details_url": "https://raw.githubusercontent.com/jpemendonca/OmniPad-CE/main/README.md"
     },
     {
       "id": "mushidani-xmb5",
@@ -53,7 +72,11 @@
       "filename": "XMB5.elf",
       "version": "1.0-beta",
       "url": "https://github.com/mushidani/XMB5/releases/download/v1.0-beta/XMB5.elf",
-      "released": "2026-11-26T03:48:23Z"
+      "author": "mushidani",
+      "source": "https://github.com/mushidani/XMB5",
+      "last_update": "2026-11-26",
+      "checksum": "589e7f2aae47774bf03457f7c42918eaf437f861410fcd21526802217082d778",
+      "details_url": "https://raw.githubusercontent.com/mushidani/XMB5/main/README.md"
     },
     {
       "id": "notmaj0r-prosperomgr",
@@ -62,7 +85,11 @@
       "filename": "ProsperoMgr.elf",
       "version": "1.2.1",
       "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
-      "released": "2026-11-15T07:24:29Z"
+      "author": "notmaj0r",
+      "source": "https://github.com/notmaj0r/ProsperoMgr",
+      "last_update": "2026-11-15",
+      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
+      "details_url": "https://raw.githubusercontent.com/notmaj0r/ProsperoMgr/main/README.md"
     }
   ]
 }
