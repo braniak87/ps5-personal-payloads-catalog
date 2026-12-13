@@ -24,7 +24,8 @@
       "author": "EchoStretch",
       "source": "https://github.com/EchoStretch/kstuff-ng",
       "last_update": "2026-12-04",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00"
+      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
+      "details_url": "https://raw.githubusercontent.com/EchoStretch/kstuff-ng/main/README.md"
     },
     {
       "id": "igorwojda-ps5-disk-space-analyzer",
@@ -57,12 +58,12 @@
       "name": "OmniPad-CE",
       "description": "Play with Xbox, 8BitDo, Switch Pro and other controllers on a jailbroken PS5 (FW 7.00–13.60). USB, 2.4 GHz dongles and Bluetooth via a USB adapter, as DualSense players 2–4.",
       "filename": "OmniPad-CE.elf",
-      "version": "1.7.4",
-      "url": "https://github.com/jpemendonca/OmniPad-CE/releases/download/v1.7.4/OmniPad-CE.elf",
+      "version": "1.7.5",
+      "url": "https://github.com/jpemendonca/OmniPad-CE/releases/download/v1.7.5/OmniPad-CE.elf",
       "author": "jpemendonca",
       "source": "https://github.com/jpemendonca/OmniPad-CE",
-      "last_update": "2026-12-10",
-      "checksum": "cb356e67edaa337c5c3e334afa4a2d359b148f2f7df9a959baebf042f30c1c58",
+      "last_update": "2026-12-12",
+      "checksum": "92d06dd7b8e58675368eb8be9b837fc7e44f98a255603b41b63f4de2c40b7257",
       "details_url": "https://raw.githubusercontent.com/jpemendonca/OmniPad-CE/main/README.md"
     },
     {
