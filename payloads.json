@@ -58,12 +58,12 @@
       "name": "OmniPad-CE",
       "description": "Play with Xbox, 8BitDo, Switch Pro and many other controllers on a jailbroken PS5. USB, 2.4 GHz dongles and Bluetooth via a USB adapter, as DualSense controllers.",
       "filename": "OmniPad-CE.elf",
-      "version": "1.7.5",
-      "url": "https://github.com/jpemendonca/OmniPad-CE/releases/download/v1.7.5/OmniPad-CE.elf",
+      "version": "1.7.6",
+      "url": "https://github.com/jpemendonca/OmniPad-CE/releases/download/v1.7.6/OmniPad-CE.elf",
       "author": "jpemendonca",
       "source": "https://github.com/jpemendonca/OmniPad-CE",
-      "last_update": "2026-12-12",
-      "checksum": "92d06dd7b8e58675368eb8be9b837fc7e44f98a255603b41b63f4de2c40b7257",
+      "last_update": "2026-12-22",
+      "checksum": "60cfdf2557795daf3a44f494ca22601c547e1d9868454a29e4e72b6d78ddac90",
       "details_url": "https://raw.githubusercontent.com/jpemendonca/OmniPad-CE/main/README.md"
     },
     {
