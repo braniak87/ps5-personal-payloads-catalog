@@ -15,19 +15,6 @@
       "details_url": "https://raw.githubusercontent.com/atreus04-GG/ps5tailscale/main/README.md"
     },
     {
-      "id": "cowboy9793-leonidasmap",
-      "name": "LeonidasMap",
-      "description": "",
-      "filename": "leonidasmap.elf",
-      "version": "0.9.54",
-      "url": "https://github.com/Cowboy9793/LeonidasMap/releases/download/v0.9.54/leonidasmap.elf",
-      "author": "Cowboy9793",
-      "source": "https://github.com/Cowboy9793/LeonidasMap",
-      "last_update": "2026-12-19",
-      "checksum": "bd17b751e72f88f9c73d276645f54ef4954160acba34314f3a8c1ee85119e052",
-      "details_url": "https://raw.githubusercontent.com/Cowboy9793/LeonidasMap/main/README.md"
-    },
-    {
       "id": "echostretch-kstuff-ng",
       "name": "kstuff-ng",
       "description": "",
@@ -104,6 +91,19 @@
       "last_update": "2026-12-27",
       "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
       "details_url": "https://raw.githubusercontent.com/notmaj0r/ProsperoMgr/main/README.md"
+    },
+    {
+      "id": "cowboy9793-leonidasmap",
+      "name": "LeonidasMap",
+      "description": "",
+      "filename": "leonidasmap.elf",
+      "version": "0.9.54",
+      "url": "https://github.com/Cowboy9793/LeonidasMap/releases/download/v0.9.54/leonidasmap.elf",
+      "author": "Cowboy9793",
+      "source": "https://github.com/Cowboy9793/LeonidasMap",
+      "last_update": "2026-12-19",
+      "checksum": "bd17b751e72f88f9c73d276645f54ef4954160acba34314f3a8c1ee85119e052",
+      "details_url": "https://raw.githubusercontent.com/Cowboy9793/LeonidasMap/main/README.md"
     }
   ]
 }
